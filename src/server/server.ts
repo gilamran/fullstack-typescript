@@ -27,7 +27,6 @@ async function bootstrap() {
   app.listen(config.SERVER_PORT, () => {
     console.log(`App listening on http://localhost:${config.SERVER_PORT}`);
   });
-
 }
 
 bootstrap();
